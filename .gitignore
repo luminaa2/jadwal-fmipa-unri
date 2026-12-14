@@ -1,0 +1,17 @@
+# Abaikan folder data mentah, riwayat run Excel, dan skrip internal
+jadwal-rapi/
+jadwal-referensi/
+
+# Jangan upload file Excel, PDF, Markdown, CSV, dan HTML backup
+*.xlsx
+*.pdf
+*.md
+*.csv
+*backup*.html
+
+# File sistem / sementara yang tidak perlu diunggah
+__pycache__/
+*.py
+*.tmp
+.DS_Store
+Thumbs.db
